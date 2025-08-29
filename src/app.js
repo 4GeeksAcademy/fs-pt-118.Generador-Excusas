@@ -6,7 +6,7 @@ import "./assets/img/rigo-baby.jpg";
 import "./assets/img/4geeks.ico";
 
 
-  //write your code here
+//write your code here
 const who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
 const action = ['ate', 'peed', 'crushed', 'broke'];
 const what = ['my homework', 'my phone', 'the car'];
@@ -24,4 +24,9 @@ function generateExcuse() {
 }
 
 // Generar una excusa cuando la página carga
-window.onload = generateExcuse;
+window.onload = function() {
+    generateExcuse();
+    
+    // Agregar evento de clic al botón
+    document.getElementById('excuse-btn').addEventListener('click', generateExcuse);
+};
