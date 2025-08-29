@@ -5,7 +5,7 @@ import "./style.css";
 import "./assets/img/rigo-baby.jpg";
 import "./assets/img/4geeks.ico";
 
-window.onload = function() {
+
   //write your code here
 const who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
 const action = ['ate', 'peed', 'crushed', 'broke'];
