@@ -5,8 +5,14 @@ import "./style.css";
 import "./assets/img/rigo-baby.jpg";
 import "./assets/img/4geeks.ico";
 
+window.onload = function() {
+  //write your code here
+    generateExcuse();
 
-//write your code here
+    // Agregar evento de clic al botón
+    document.getElementById('excuse-btn').addEventListener('click', generateExcuse);
+};
+
 const who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
 const action = ['ate', 'peed', 'crushed', 'broke'];
 const what = ['my homework', 'my phone', 'the car'];
@@ -23,10 +29,3 @@ function generateExcuse() {
     document.getElementById('excuse').textContent = excuse;
 }
 
-// Generar una excusa cuando la página carga
-window.onload = function() {
-    generateExcuse();
-    
-    // Agregar evento de clic al botón
-    document.getElementById('excuse-btn').addEventListener('click', generateExcuse);
-};
